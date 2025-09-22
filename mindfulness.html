@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mindfulness – Green Bite</title>
+<link rel="stylesheet" href="style/mindfulness.css">
+<script src="script/mindfulness.js" defer></script>
+</head>
+<body>
+
+<div class="floating-icon">🌿</div>
+<div class="floating-icon">💧</div>
+<div class="floating-icon">🌸</div>
+<div class="floating-icon">🕊️</div>
+
+<div class="container">
+  <h1>🧘 Mindfulness</h1>
+
+  <div class="glass-card breathing-container">
+    <div id="breathingCircle" class="breathing-circle"></div>
+    <p id="breathingText">Inhale...</p>
+  </div>
+
+  <div class="glass-card timer-container">
+    <h2>Session Timer</h2>
+    <div class="timer-display" id="timerDisplay">10:00</div>
+    <button id="startTimerBtn">Start Session</button>
+    <button id="resetTimerBtn">Reset</button>
+  </div>
+
+  <div class="glass-card sound-container">
+    <h2>Ambient Sounds</h2>
+    <button id="toggleSoundBtn">🔊 Play/Stop</button>
+    <audio id="ambientSound" loop>
+      <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="glass-card sessions-container">
+    <h2>Completed Sessions</h2>
+    <p id="sessionsCount">You have completed 0 sessions</p>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+/* Animated Yellow-Green Gradient Background */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column; /* stack content vertically */
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #812727, #9e2828, #b06565, #e2c1c1);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  overflow-x: hidden;  /* prevent horizontal scroll */
+  /* remove align-items and justify-content to allow scrolling */
+}
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+/* Container */
+.container {
+  text-align: center;
+  width: 90%;
+  max-width: 500px;
+  color: #333;
+  z-index: 10;
+  margin: 20px auto; /* center container horizontally with spacing */
+  padding-bottom: 50px; /* add space at bottom for scrolling */
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 25px;
+  margin: 20px 0;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.glass-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Form Elements */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  margin-top: 5px;
+}
+
+/* Button */
+button {
+  background: linear-gradient(135deg, #e63535, #7a0e0e);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 15px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(204, 22, 22, 0.7);
+}
+
+/* Results */
+.results h2 {
+  margin-bottom: 15px;
+  color: #980202;
+}
+
+.results h3 {
+  font-size: 20px;
+  margin: 10px 0;
+  color: #ac2222;
+  text-shadow: 0 0 5px #890e0e;
+}
+
+/* Macros & Progress Bars */
+.macro {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #a52222;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 15px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #e63535, #750909);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+/* Floating Fitness Icons */
+@keyframes floatUp {
+  0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+  50% { opacity: 0.7; }
+  100% { transform: translateY(-50px) rotate(360deg); opacity: 0; }
+}
+
+.fitness-icon {
+  position: fixed;
+  font-size: 30px;
+  pointer-events: none;
+  animation: floatUp linear infinite;
+  z-index: 0;
+  opacity: 0;
+}
+
+.fitness-icon:nth-child(1) { left: 10%; animation-duration: 12s; animation-delay: 0s; }
+.fitness-icon:nth-child(2) { left: 25%; animation-duration: 15s; animation-delay: 3s; }
+.fitness-icon:nth-child(3) { left: 40%; animation-duration: 18s; animation-delay: 1s; }
+.fitness-icon:nth-child(4) { left: 55%; animation-duration: 20s; animation-delay: 5s; }
+.fitness-icon:nth-child(5) { left: 70%; animation-duration: 14s; animation-delay: 2s; }
+.fitness-icon:nth-child(6) { left: 85%; animation-duration: 16s; animation-delay: 4s; }

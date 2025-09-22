@@ -1,0 +1,110 @@
+/* Features Section */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 6rem 2rem 4rem 2rem; /* added top padding so tiles don’t go up */
+  background: linear-gradient(-45deg, #f076d6cf, #e7f061, #61a5e0, #eb9731); /* light green background */
+  margin: 0;
+  margin-top: 150px;
+}
+
+/* Feature Tiles */
+.feature-tile {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-tile:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.feature-tile img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.feature-tile h3 {
+  margin-bottom: 0.5rem;
+  color: var(--dark-green);
+}
+
+.feature-tile p {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  color: #255b12bc;
+}
+
+.feature-tile .btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: var(--dark-green);
+  color: rgb(14, 116, 12);
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* Typing Greeting */
+#greeting {
+  position: absolute;     
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;             
+  background: rgba(255, 255, 255, 0.5);
+  color: #000000;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center; /* fixed from '100' */
+  padding: 30px;
+}
+
+#greeting .typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 10px solid #fff;
+  animation: typing 4s steps(30, end), blink 0s step-end infinite;
+  letter-spacing: 1.5px; /* added spacing */
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 30ch; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+/* Smooth scroll offset for header */
+section {
+  scroll-margin-top: 100px;
+}
+
+/* Quote Box */
+.quote-box {
+  position: absolute;
+  bottom: 15%;
+  left: 5%;
+  max-width: 380px;
+  background: var(--overlay-green);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  font-size: 1.4rem;
+  
+}
+
+
+
+

@@ -1,177 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenBite</title>
-    <style src="./style/style.css">defer</style>
-    <script src="./script/script.js">defer</script>
-</head>
-<body>
-    <!DOCTYPE html>
-<html lang="en">
-<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Green Bite</title>
-
-<!-- ===== CSS ===== -->
-<style>
-:root{
-  --dark-green:#3a4c1f;
-  --light-green:#f0ffda;
-  --mid-green:#a8d479;
-}
-
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-  font-family: "Segoe UI", Tahoma, sans-serif;
-}
-
-body{
-  background: var(--light-green);
-}
-
-/* ---- Header ---- */
-header{
-  background: var(--dark-green);
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:1rem 2rem;
-}
-
-.brand{
-  display:flex;
-  align-items:center;
-  gap:.5rem;
-  color:white;
-}
-
-.brand img{
-  width:45px;
-  height:auto;
-}
-
-.brand h1{
-  font-size:1.4rem;
-  font-weight:700;
-}
-
-/* ---- Nav ---- */
-nav{
-  display:flex;
-  gap:1rem;
-}
-nav a{
-  text-decoration:none;
-  background:white;
-  color:var(--dark-green);
-  padding:.5rem 1rem;
-  border-radius:25px;
-  font-weight:600;
-  transition:background .3s;
-}
-nav a:hover{
-  background:var(--mid-green);
-}
-
-/* ---- Hero ---- */
-.hero{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:3rem 2rem;
-  flex-wrap:wrap;
-}
-
-.quote-box{
-  background:var(--mid-green);
-  color:var(--dark-green);
-  font-size:1.5rem;
-  font-weight:600;
-  max-width:500px;
-  line-height:1.6;
-  padding:2rem;
-  border-radius:6px;
-  margin-bottom:2rem;
-}
-
-.hero img{
-  max-width:850px;
-  width:800%;
-  border-radius:6px;
-  box-shadow:0 4px 10px rgba(0,0,0,.2);
-}
-
-/* ---- Responsive ---- */
-@media (max-width:768px){
-  .hero{
-    flex-direction:column;
-    text-align:center;
-  }
-  .quote-box{
-    font-size:1.2rem;
-  }
-}
-</style>
+<script src="./script/script.js" defer></script>
+<link rel="stylesheet" href="./style/style.css">
 </head>
-
 <body>
-  <!-- ===== HEADER ===== -->
+<section class="hero" id="hero">
   <header>
-    <div class="brand">
-      <!-- Replace with your apple logo image -->
-      <img src="images/apple.jpg"
-           alt="Green Bite Logo">
-      <h1>Green Bite</h1>
-    </div>
-    <nav>
-      <a href="#">🏠 Home</a>
-      <a href="#">📞 Contact us</a>
-    </nav>
+    <nav class="navbar">
+  <div class="brand">
+    <img src="./images/apple-logo.jpg" alt="Green Bite Logo">
+    <h1>Green Bite</h1>
+  </div>
+
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <ul class="nav-links" id="nav-links">
+    <li><a href="home.html">🏠 Home</a></li>
+    <li><a href="#contact">📞 Contact Us</a></li>
+    <li><a href="#feedback">✉️ Feedback</a></li>
+    <li><a href="recipes.html">🍴 Recipes</a></li>
+    <li><a href="workout.html">💪 Workout</a></li>
+    <li><a href="calculator.html">⚖️ Calculator</a></li>
+    <li><a href="mindfulness.html">🧘 Mindfulness</a></li>
+  </ul>
+</nav>
+
   </header>
 
-  <!-- ===== HERO SECTION ===== -->
-  <section class="hero">
-    <div class="quote-box" id="quote">
-      “Healthy habits don’t start with giant leaps—they begin with one simple, powerful step.”
-    </div>
-
-    <!-- Replace the src with your healthy girl photo -->
-    <img src="images/pic2.jpg"
-         alt="Healthy girl with a meal bowl">
-  </section>
-
-<!-- ===== JavaScript ===== -->
-<script>
-/* Example JS: cycle different health quotes automatically */
-const quotes = [
-  "“Every small step you take today builds the stronger, healthier version of you tomorrow.”",
-"“Healthy habits don’t start with giant leaps—they begin with one simple, powerful step.”",
-"“Your wellness journey isn’t a sprint; it’s a collection of steady steps toward lasting vitality.”",
-"“Move with purpose, eat with care, and watch small daily choices transform your life.”",
-"“Each mindful step is an investment in a healthier, happier future.”",
-"“Better health isn’t about perfection—it’s about showing up for yourself, one step at a time.”",
-"“Strong bodies and clear minds grow from simple daily actions—start with a single step today.”",
-"“Every walk, every healthy bite, every deep breath is a step toward a vibrant you.”",
-"“Great changes begin with small, consistent choices—let today’s step be your first.”",
-"“Your path to wellness starts here: one positive step, repeated every day.”"
+  <div class="quote-box" id="quote">
+    “Every small step you take today builds the stronger, healthier version of you tomorrow.”
+  </div>
+</section>
 
 
-];
+<section id="contact" class="contact-section">
+  <h2>Contact Us</h2>
+  <p>Email: support@greenbite.com</p>
+  <p>Phone: +94 123 456 789</p>
+  <p>Address: 123 Healthy Street, Colombo, Sri Lanka</p>
+</section>
 
-let i = 0;
-setInterval(()=>{
-   i = (i + 1) % quotes.length;
-   document.getElementById("quote").textContent = quotes[i];
-}, 5000); // changes every 5 seconds
-</script>
+<section id="feedback" class="feedback-section">
+  <h2>Feedback</h2>
+  <form id="feedbackForm">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Feedback" rows="4" required></textarea>
+    <button type="submit">Submit</button>
+  </form>
 
-</body>
-</html>
+ <div id="successPopup" class="popup">Thank you! Your feedback has been submitted successfully.</div>
 
+
+</section>
 </body>
 </html>
