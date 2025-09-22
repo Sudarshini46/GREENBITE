@@ -1,4 +1,4 @@
-// Workout Data with Emojis
+
 const workouts = {
   arms: {
     none: ["💪 Push-ups", "🤸‍♂️ Tricep Dips", "🙆‍♂️ Arm Circles"],
@@ -25,7 +25,7 @@ const circumference = 2 * Math.PI * radius;
 circle.style.strokeDasharray = `${circumference} ${circumference}`;
 circle.style.strokeDashoffset = circumference;
 
-// Floating icons
+
 const icons = ["🏋️‍♂️","🧘‍♀️","🏃‍♂️","🤸‍♂️","🚴‍♀️","🦵"];
 function createFloatingIcon() {
   const icon = document.createElement("div");
@@ -40,7 +40,7 @@ function createFloatingIcon() {
 }
 setInterval(createFloatingIcon, 2000);
 
-// Generate Workout
+
 generateBtn.addEventListener("click", () => {
   const bodyPart = document.getElementById("bodyPart").value;
   const equipment = document.getElementById("equipment").value;
@@ -58,7 +58,7 @@ generateBtn.addEventListener("click", () => {
   startTimer(shuffled);
 });
 
-// Circular Timer
+
 function setProgress(percent) {
   const offset = circumference - percent / 100 * circumference;
   circle.style.strokeDashoffset = offset;

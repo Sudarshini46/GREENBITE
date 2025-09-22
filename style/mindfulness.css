@@ -1,4 +1,4 @@
-/* Animated Gradient Background */
+
 body {
   font-family: Arial, sans-serif;
   margin: 0;
@@ -18,14 +18,12 @@ body {
   100% {background-position: 0% 50%;}
 }
 
-/* Container */
 .container {
   width: 90%;
   max-width: 600px;
   text-align: center;
 }
 
-/* Glass Cards */
 .glass-card {
   background: rgba(255,255,255,0.15);
   border-radius: 25px;
@@ -41,7 +39,6 @@ body {
   box-shadow: 0 12px 40px rgba(0,0,0,0.4);
 }
 
-/* Breathing Circle */
 .breathing-container {
   display: flex;
   flex-direction: column;
@@ -52,7 +49,7 @@ body {
   width: 160px;
   height: 160px;
   border-radius: 50%;
-  background: radial-gradient(circle, #c084fc, #7b2ff7); /* Purple gradient */
+  background: radial-gradient(circle, #c084fc, #7b2ff7); 
   margin: 20px 0;
   animation: breathe 10s ease-in-out infinite;
   box-shadow: 0 0 20px rgba(123,47,247,0.7);
@@ -62,7 +59,7 @@ body {
 #breathingText {
   font-size: 24px;
   font-weight: bold;
-  color: #f3e8ff; /* Light purple text */
+  color: #f3e8ff; 
   text-shadow: 0 0 10px #c084fc;
 }
 
@@ -72,7 +69,6 @@ body {
   100% { transform: scale(1); box-shadow: 0 0 20px rgba(123,47,247,0.8); }
 }
 
-/* Timer */
 .timer-display {
   font-size: 36px;
   margin: 15px 0;
@@ -80,9 +76,8 @@ body {
   text-shadow: 0 0 15px #c084fc;
 }
 
-/* Buttons */
 button {
-  background: linear-gradient(135deg, #c084fc, #7b2ff7); /* Purple gradient */
+  background: linear-gradient(135deg, #c084fc, #7b2ff7); 
   color: #fff;
   padding: 12px 25px;
   margin: 5px;
@@ -97,7 +92,6 @@ button:hover {
   box-shadow: 0 0 15px rgba(123,47,247,0.7);
 }
 
-/* Floating Icons */
 .floating-icon {
   position: fixed;
   font-size: 30px;
@@ -105,7 +99,7 @@ button:hover {
   animation: floatUp linear infinite;
   z-index: 0;
   opacity: 0;
-  color: #e0c3fc; /* Optional light purple tint */
+  color: #e0c3fc; 
 }
 
 @keyframes floatUp {

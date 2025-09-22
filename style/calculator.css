@@ -1,15 +1,15 @@
-/* Animated Yellow-Green Gradient Background */
+
 body {
   font-family: Arial, sans-serif;
   margin: 0;
   display: flex;
-  flex-direction: column; /* stack content vertically */
+  flex-direction: column; 
   min-height: 100vh;
   background: linear-gradient(-45deg, #812727, #9e2828, #b06565, #e2c1c1);
   background-size: 400% 400%;
   animation: gradientBG 15s ease infinite;
-  overflow-x: hidden;  /* prevent horizontal scroll */
-  /* remove align-items and justify-content to allow scrolling */
+  overflow-x: hidden;  
+
 }
 @keyframes gradientBG {
   0% {background-position: 0% 50%;}
@@ -17,18 +17,18 @@ body {
   100% {background-position: 0% 50%;}
 }
 
-/* Container */
+
 .container {
   text-align: center;
   width: 90%;
   max-width: 500px;
   color: #333;
   z-index: 10;
-  margin: 20px auto; /* center container horizontally with spacing */
-  padding-bottom: 50px; /* add space at bottom for scrolling */
+  margin: 20px auto; 
+  padding-bottom: 50px; 
 }
 
-/* Glassmorphism Cards */
+
 .glass-card {
   background: rgba(255,255,255,0.2);
   border-radius: 20px;
@@ -43,14 +43,12 @@ body {
   transform: translateY(-5px);
 }
 
-/* Heading */
 h1 {
   margin-bottom: 20px;
   font-size: 32px;
   text-shadow: 0 0 10px rgba(255,255,255,0.5);
 }
 
-/* Form Elements */
 .form-group {
   margin-bottom: 15px;
   text-align: left;
@@ -65,7 +63,6 @@ input, select {
   margin-top: 5px;
 }
 
-/* Button */
 button {
   background: linear-gradient(135deg, #e63535, #7a0e0e);
   color: #fff;
@@ -82,7 +79,6 @@ button:hover {
   box-shadow: 0 0 15px rgba(204, 22, 22, 0.7);
 }
 
-/* Results */
 .results h2 {
   margin-bottom: 15px;
   color: #980202;
@@ -95,7 +91,6 @@ button:hover {
   text-shadow: 0 0 5px #890e0e;
 }
 
-/* Macros & Progress Bars */
 .macro {
   display: flex;
   justify-content: space-between;
@@ -121,7 +116,6 @@ button:hover {
   transition: width 0.5s ease;
 }
 
-/* Floating Fitness Icons */
 @keyframes floatUp {
   0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
   50% { opacity: 0.7; }

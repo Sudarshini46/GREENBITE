@@ -56,21 +56,15 @@ hamburger.addEventListener("click", () => {
   navLinks.classList.toggle("active");
 });
 
-
-// Wait until the DOM is ready
 document.addEventListener("DOMContentLoaded", function () {
   const feedbackForm = document.getElementById("feedbackForm");
 
   feedbackForm.addEventListener("submit", function (e) {
-    e.preventDefault(); // stop page from refreshing
+    e.preventDefault(); 
 
-    // ---- your code to actually send the feedback can go here ----
-    // e.g., sending to a backend with fetch()
 
-    // Show a simple popup success message
     alert("✅ Thank you! Your feedback has been submitted successfully.");
 
-    // Optionally reset the form fields
     feedbackForm.reset();
   });
 });
@@ -80,7 +74,7 @@ feedbackForm.addEventListener("submit", function (e) {
   e.preventDefault();
   popup.classList.add("show");
   feedbackForm.reset();
-  // remove after animation so it can be shown again later
+
   setTimeout(() => popup.classList.remove("show"), 3000);
 });
 

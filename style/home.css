@@ -1,15 +1,14 @@
-/* Features Section */
+
 .features {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 2rem;
-  padding: 6rem 2rem 4rem 2rem; /* added top padding so tiles don’t go up */
-  background: linear-gradient(-45deg, #f076d6cf, #e7f061, #61a5e0, #eb9731); /* light green background */
+  padding: 6rem 2rem 4rem 2rem; 
+  background: linear-gradient(-45deg, #f076d6cf, #e7f061, #61a5e0, #eb9731); 
   margin: 0;
   margin-top: 150px;
 }
 
-/* Feature Tiles */
 .feature-tile {
   background: white;
   border-radius: 12px;
@@ -53,7 +52,6 @@
   font-weight: 600;
 }
 
-/* Typing Greeting */
 #greeting {
   position: absolute;     
   top: 10%;
@@ -64,7 +62,7 @@
   color: #000000;
   font-size: 2rem;
   font-weight: 700;
-  text-align: center; /* fixed from '100' */
+  text-align: center; 
   padding: 30px;
 }
 
@@ -74,7 +72,7 @@
   white-space: nowrap;
   border-right: 10px solid #fff;
   animation: typing 4s steps(30, end), blink 0s step-end infinite;
-  letter-spacing: 1.5px; /* added spacing */
+  letter-spacing: 1.5px; 
 }
 
 @keyframes typing {
@@ -86,12 +84,10 @@
   50% { border-color: transparent; }
 }
 
-/* Smooth scroll offset for header */
 section {
   scroll-margin-top: 100px;
 }
 
-/* Quote Box */
 .quote-box {
   position: absolute;
   bottom: 15%;

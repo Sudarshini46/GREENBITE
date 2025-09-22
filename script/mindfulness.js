@@ -1,20 +1,18 @@
-// Breathing Text Synced with CSS Animation
+
 const breathingText = document.getElementById("breathingText");
 
 function updateBreathingText() {
-  // 5s inhale, 5s exhale cycle
   let inhale = true;
   setInterval(() => {
     inhale = !inhale;
     breathingText.textContent = inhale ? "Inhale..." : "Exhale...";
-  }, 5000); // changes every 5 seconds
+  }, 5000); 
 }
 
 updateBreathingText();
 
-// --- Timer ---
 let timer;
-let totalTime = 10 * 60; // 10 minutes
+let totalTime = 10 * 60; 
 const timerDisplay = document.getElementById("timerDisplay");
 const startBtn = document.getElementById("startTimerBtn");
 const resetBtn = document.getElementById("resetTimerBtn");
@@ -47,7 +45,7 @@ resetBtn.addEventListener("click", () => {
   updateTimerDisplay(totalTime);
 });
 
-// --- Ambient Sound ---
+
 const ambientSound = document.getElementById("ambientSound");
 const toggleSoundBtn = document.getElementById("toggleSoundBtn");
 toggleSoundBtn.addEventListener("click", () => {
@@ -60,7 +58,6 @@ toggleSoundBtn.addEventListener("click", () => {
   }
 });
 
-// --- Sessions Tracking ---
 const sessionsCount = document.getElementById("sessionsCount");
 function loadSessions() {
   const count = localStorage.getItem("mindfulnessSessions") || 0;

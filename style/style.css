@@ -22,7 +22,6 @@ body {
   font-family: Arial, sans-serif;
 }
 
-/* Header */
 header {
   width: 100%;
   display: flex;
@@ -81,17 +80,14 @@ nav .nav-search input {
 }
 
 
-
-/* Hero Section */
 .hero {
   position: relative;
-  min-height: 100vh; /* full screen */
+  min-height: 100vh; 
   background: center/cover no-repeat;
   margin: 0;
   padding-bottom: 100px;
 }
 
-/* Quote Box */
 .quote-box {
   position: absolute;
   bottom: 15%;
@@ -112,12 +108,9 @@ nav .nav-search input {
   opacity: 0;
 }
 
-
-
-/* Contact Section */
 .contact-section {
   padding: 50px 20px;
-  margin: 0; /* remove gap */
+  margin: 0; 
   background: #f0f0f0;
   text-align: left;
 }
@@ -132,10 +125,9 @@ nav .nav-search input {
   font-size: 1.1rem;
 }
 
-/* Feedback Section */
 .feedback-section {
   padding: 50px 20px;
-  margin: 0; /* remove gap */
+  margin: 0; 
   background: #f8f8f8;
   text-align: left;
 }
@@ -240,7 +232,6 @@ nav .nav-search input {
   transform: scale(1.05);
 }
 
-/* Hamburger */
 .navbar .hamburger {
   display: none;
   flex-direction: column;
@@ -255,7 +246,6 @@ nav .nav-search input {
   border-radius: 3px;
 }
 
-/* Responsive */
 @media screen and (max-width: 768px) {
   .navbar .nav-links {
     position: fixed;
